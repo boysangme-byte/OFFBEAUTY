@@ -4,26 +4,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>김현진 | Commerce Marketer</title>
-    <meta name="description" content="데이터로 거래를 설계하는 커머스 마케터 김현진입니다.">
+    <title>김현진 | Beauty Commerce Marketer</title>
+    <meta name="description" content="뷰티 데이터로 프로모션을 설계하고 현장에서 실행하는 마케터 김현진입니다.">
     <link rel="stylesheet" as="style" crossorigin
         href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
     <style>
         html {
             scroll-behavior: smooth;
-            scroll-padding-top: 90px;
+            scroll-padding-top: 88px;
         }
 
         :root {
             --white: #ffffff;
-            --off-white: #fafafa;
-            --black: #111111;
-            --dark: #1a1a1a;
-            --gray: #6b6b6b;
-            --light-gray: #999999;
-            --border: #e5e5e5;
-            --line: #ededed;
-            --accent: #111111;
+            --lavender-bg: #f5f0fb;
+            --black: #1e1530;
+            --ink: #2d2240;
+            --gray: #837891;
+            --light-gray: #b0a4c2;
+            --border: #e9e1f4;
+            --line: #f1ecf8;
+            --purple: #5b2d91;
+            --purple-soft: #7b4bb0;
+            --purple-deep: #3d1d6b;
+            --purple-bg: #ede4f7;
+            --purple-glow: rgba(91, 45, 145, 0.25);
+            --lavender: #c8b5df;
         }
 
         * {
@@ -41,186 +46,164 @@
             -webkit-font-smoothing: antialiased;
         }
 
-        a {
-            text-decoration: none;
-            color: inherit;
-            transition: 0.3s ease;
-        }
-
-        ul {
-            list-style: none;
-        }
-
-        img {
-            max-width: 100%;
-            display: block;
-        }
+        a { text-decoration: none; color: inherit; transition: 0.3s ease; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
 
         #progress-container {
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 2px;
+            top: 0; left: 0;
+            width: 100%; height: 3px;
             background: transparent;
             z-index: 1000;
         }
 
         #progress-bar {
             height: 100%;
-            background: var(--black);
+            background: linear-gradient(90deg, var(--purple), var(--lavender));
             width: 0%;
             transition: width 0.1s;
         }
 
         .container {
-            max-width: 980px;
+            max-width: 1000px;
             margin: 0 auto;
-            padding: 0 32px;
+            padding: 0 28px;
         }
 
         section {
-            padding: 130px 0;
+            padding: 120px 0;
             border-bottom: 1px solid var(--line);
         }
 
         h1, h2, h3, h4 {
             color: var(--black);
-            font-weight: 700;
-            letter-spacing: -0.03em;
+            font-weight: 800;
+            letter-spacing: -0.04em;
         }
 
         h1 {
-            font-size: 46px;
-            line-height: 1.35;
-            margin-bottom: 28px;
-            font-weight: 800;
+            font-size: 48px;
+            line-height: 1.32;
+            margin-bottom: 26px;
+            font-weight: 900;
         }
+
+        h1 .accent { color: var(--purple); }
 
         h2 {
             font-size: 15px;
-            margin-bottom: 50px;
-            font-weight: 700;
-            letter-spacing: 0.15em;
+            margin-bottom: 48px;
+            font-weight: 800;
+            letter-spacing: 0.12em;
             text-transform: uppercase;
             color: var(--black);
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 12px;
         }
 
         h2::before {
             content: '';
-            width: 28px;
-            height: 1px;
-            background: var(--black);
+            width: 24px; height: 3px;
+            background: var(--purple);
+            border-radius: 2px;
         }
 
         .section-num {
             font-size: 13px;
-            color: var(--light-gray);
+            color: var(--purple);
             letter-spacing: 0.1em;
-            font-weight: 600;
+            font-weight: 800;
         }
 
         h3 {
-            font-size: 21px;
+            font-size: 22px;
             margin-bottom: 14px;
-            font-weight: 700;
+            font-weight: 800;
         }
 
         p {
-            color: var(--dark);
+            color: var(--ink);
             margin-bottom: 18px;
             font-size: 15.5px;
             word-break: keep-all;
-            font-weight: 400;
-            line-height: 1.75;
+            line-height: 1.78;
         }
 
-        strong {
-            color: var(--black);
-            font-weight: 700;
-        }
+        strong { color: var(--black); font-weight: 700; }
 
         .highlight {
-            font-weight: 700;
-            color: var(--black);
-            border-bottom: 1px solid var(--black);
-            padding-bottom: 1px;
+            color: var(--purple-deep);
+            font-weight: 800;
+            background: linear-gradient(transparent 60%, var(--purple-bg) 60%);
+            padding: 0 2px;
         }
 
         .meta {
             color: var(--gray);
             font-size: 13.5px;
-            margin-bottom: 36px;
+            margin-bottom: 34px;
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 11px;
             font-weight: 500;
             flex-wrap: wrap;
-            letter-spacing: 0.02em;
         }
 
-        .meta .dot {
-            width: 3px;
-            height: 3px;
-            background: var(--light-gray);
-            border-radius: 50%;
-        }
+        .meta .dot { width: 3px; height: 3px; background: var(--light-gray); border-radius: 50%; }
 
-        .meta .tag {
-            color: var(--black);
-            font-weight: 600;
-            border: 1px solid var(--border);
-            padding: 3px 11px;
-            border-radius: 2px;
+        .tag {
+            color: var(--purple);
+            font-weight: 700;
             font-size: 12px;
-            letter-spacing: 0.05em;
+            background: var(--purple-bg);
+            padding: 4px 11px;
+            border-radius: 20px;
+            letter-spacing: 0.03em;
         }
 
         .tech-stack {
             display: flex;
             flex-wrap: wrap;
             gap: 8px;
-            margin-bottom: 36px;
+            margin-bottom: 32px;
         }
 
         .tech-tag {
+            background: var(--lavender-bg);
             border: 1px solid var(--border);
             padding: 6px 15px;
-            border-radius: 2px;
-            color: var(--dark);
+            border-radius: 20px;
+            color: var(--ink);
             font-size: 12.5px;
-            font-weight: 500;
-            letter-spacing: 0.02em;
+            font-weight: 600;
         }
 
         .resume-tags {
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
-            margin-top: 32px;
+            margin-top: 30px;
         }
 
         .resume-tag {
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            border: 1px solid var(--black);
-            padding: 9px 18px;
-            border-radius: 2px;
-            color: var(--black);
+            background: var(--purple-bg);
+            padding: 9px 17px;
+            border-radius: 20px;
+            color: var(--purple-deep);
             font-size: 13px;
-            font-weight: 600;
-            letter-spacing: 0.01em;
+            font-weight: 700;
         }
 
         header {
-            padding: 22px 0;
+            padding: 20px 0;
             position: sticky;
             top: 0;
-            background: rgba(255, 255, 255, 0.92);
+            background: rgba(255, 255, 255, 0.94);
             backdrop-filter: blur(10px);
             border-bottom: 1px solid var(--line);
             z-index: 100;
@@ -233,11 +216,13 @@
         }
 
         .logo {
-            font-weight: 800;
-            font-size: 19px;
-            letter-spacing: 0.08em;
+            font-weight: 900;
+            font-size: 20px;
+            letter-spacing: 0.04em;
             color: var(--black);
         }
+
+        .logo span { color: var(--purple); }
 
         nav ul {
             display: flex;
@@ -247,193 +232,119 @@
         }
 
         nav a {
-            font-size: 13px;
-            font-weight: 500;
+            font-size: 13.5px;
+            font-weight: 600;
             color: var(--gray);
-            letter-spacing: 0.02em;
         }
 
-        nav a:hover {
-            color: var(--black);
-        }
+        nav a:hover { color: var(--purple); }
 
         #hero {
-            padding: 150px 0 130px;
+            padding: 140px 0 120px;
+            background:
+                radial-gradient(circle at 90% 10%, var(--purple-bg), transparent 42%),
+                radial-gradient(circle at 5% 90%, rgba(123, 75, 176, 0.06), transparent 35%);
         }
 
-        .hero-layout {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 70px;
-        }
-
-        .hero-text {
-            flex: 1.3;
-        }
+        .hero-text { max-width: 720px; }
 
         .hero-text .intro-label {
             font-size: 13px;
-            letter-spacing: 0.2em;
-            color: var(--light-gray);
-            font-weight: 600;
+            letter-spacing: 0.18em;
+            color: var(--purple);
+            font-weight: 800;
             text-transform: uppercase;
-            margin-bottom: 28px;
-            display: block;
-        }
-
-        .hero-image {
-            width: 280px;
-            height: 350px;
-            flex-shrink: 0;
-            border-radius: 2px;
-            overflow: hidden;
-            border: 1px solid var(--border);
-            position: relative;
-            filter: grayscale(100%);
-            transition: 0.6s ease;
-        }
-
-        .hero-image:hover {
-            filter: grayscale(0%);
-        }
-
-        .hero-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
+            margin-bottom: 26px;
+            display: inline-block;
+            background: var(--purple-bg);
+            padding: 6px 14px;
+            border-radius: 20px;
         }
 
         .btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 15px 38px;
-            background: var(--black);
+            padding: 15px 36px;
+            background: var(--purple);
             color: var(--white);
-            font-weight: 600;
-            font-size: 14px;
-            border-radius: 2px;
-            border: 1px solid var(--black);
+            font-weight: 700;
+            font-size: 14.5px;
+            border-radius: 30px;
+            border: 1px solid var(--purple);
             transition: 0.3s;
-            letter-spacing: 0.03em;
+            box-shadow: 0 6px 20px rgba(91, 45, 145, 0.3);
         }
 
         .btn:hover {
-            background: var(--white);
-            color: var(--black);
+            background: var(--purple-deep);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 26px rgba(91, 45, 145, 0.4);
         }
 
         .btn-outline {
             background: var(--white);
-            border: 1px solid var(--black);
-            color: var(--black);
+            border: 1.5px solid var(--purple);
+            color: var(--purple);
+            box-shadow: none;
         }
 
         .btn-outline:hover {
-            background: var(--black);
+            background: var(--purple);
             color: var(--white);
         }
 
         .work-row {
             display: flex;
-            gap: 56px;
-            align-items: flex-start;
-            margin-bottom: 70px;
+            gap: 48px;
+            align-items: center;
+            margin-bottom: 56px;
         }
 
-        .work-row:last-child {
-            margin-bottom: 0;
-        }
+        .work-row:last-child { margin-bottom: 0; }
+        .work-row:nth-child(even) { flex-direction: row-reverse; }
 
-        .work-row:nth-child(even) {
-            flex-direction: row-reverse;
-        }
-
-        .work-content {
-            flex: 1.15;
-        }
+        .work-content { flex: 1.1; }
 
         .work-content .num {
             font-size: 13px;
-            color: var(--light-gray);
-            font-weight: 700;
-            letter-spacing: 0.08em;
+            color: var(--purple);
+            font-weight: 800;
+            letter-spacing: 0.06em;
             margin-bottom: 10px;
             display: block;
         }
 
         .work-image {
-            flex: 0.85;
+            flex: 0.9;
             cursor: zoom-in;
             overflow: hidden;
-            border-radius: 2px;
+            border-radius: 14px;
             border: 1px solid var(--border);
+            box-shadow: 0 12px 30px rgba(91, 45, 145, 0.08);
         }
 
         .work-image img {
             width: 100%;
             height: auto;
-            transition: 0.6s ease;
+            transition: 0.5s ease;
         }
 
-        .work-image:hover img {
-            transform: scale(1.03);
-        }
-
-        .feature-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1px;
-            margin-top: 40px;
-            background: var(--border);
-            border: 1px solid var(--border);
-        }
-
-        .feature-box {
-            background: var(--white);
-            padding: 36px 30px;
-            transition: 0.3s ease;
-        }
-
-        .feature-box:hover {
-            background: var(--off-white);
-        }
-
-        .feature-num {
-            font-size: 13px;
-            font-weight: 700;
-            color: var(--light-gray);
-            letter-spacing: 0.1em;
-            margin-bottom: 16px;
-            display: block;
-        }
-
-        .feature-box h4 {
-            font-size: 16px;
-            margin-bottom: 10px;
-            font-weight: 700;
-        }
-
-        .feature-box p {
-            font-size: 14px;
-            margin-bottom: 0;
-            color: var(--gray);
-        }
+        .work-image:hover img { transform: scale(1.04); }
 
         .gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
             gap: 16px;
-            margin-top: 36px;
+            margin-top: 30px;
         }
 
         .gallery-item {
             position: relative;
             height: 210px;
-            background: var(--off-white);
+            background: var(--lavender-bg);
             border: 1px solid var(--border);
-            border-radius: 2px;
+            border-radius: 12px;
             overflow: hidden;
             cursor: zoom-in;
             transition: 0.3s;
@@ -443,32 +354,29 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
-            transition: 0.6s ease;
-            filter: grayscale(20%);
+            transition: 0.5s ease;
         }
 
-        .gallery-item:hover img {
-            transform: scale(1.04);
-            filter: grayscale(0%);
+        .gallery-item:hover {
+            border-color: var(--purple);
+            box-shadow: 0 0 22px var(--purple-glow);
         }
+
+        .gallery-item:hover img { transform: scale(1.05); }
 
         .gallery-caption {
             position: absolute;
-            bottom: 0;
-            left: 0;
+            bottom: 0; left: 0;
             width: 100%;
-            background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
+            background: linear-gradient(to top, rgba(30, 21, 48, 0.85), transparent);
             color: #fff;
-            font-size: 13px;
-            padding: 24px 14px 12px;
+            font-size: 13.5px;
+            padding: 22px 14px 11px;
             text-align: left;
             font-weight: 500;
-            letter-spacing: 0.01em;
         }
 
-        .slider-wrapper {
-            margin-top: 36px;
-        }
+        .slider-wrapper { margin-top: 30px; }
 
         .slider-container {
             display: flex;
@@ -476,20 +384,22 @@
             gap: 16px;
             padding-bottom: 18px;
             scrollbar-width: thin;
-            scrollbar-color: var(--light-gray) var(--white);
+            scrollbar-color: var(--purple-soft) var(--white);
         }
 
         .slider-item {
             min-width: 290px;
             height: 210px;
             border: 1px solid var(--border);
-            border-radius: 2px;
+            border-radius: 12px;
             overflow: hidden;
             cursor: zoom-in;
             flex-shrink: 0;
-            background: var(--off-white);
+            background: var(--lavender-bg);
             transition: 0.3s;
         }
+
+        .slider-item:hover { border-color: var(--purple); }
 
         .slider-item img {
             width: 100%;
@@ -499,103 +409,84 @@
 
         .archive-details {
             border: 1px solid var(--border);
-            border-radius: 2px;
+            border-radius: 14px;
             margin-top: 24px;
             overflow: hidden;
         }
 
         .archive-summary {
-            padding: 28px 32px;
+            padding: 26px 30px;
             font-size: 15px;
-            font-weight: 700;
+            font-weight: 800;
             color: var(--black);
             cursor: pointer;
             list-style: none;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.06em;
             text-transform: uppercase;
             transition: 0.2s;
         }
 
-        .archive-summary::-webkit-details-marker {
-            display: none;
-        }
-
-        .archive-summary:hover {
-            background: var(--off-white);
-        }
+        .archive-summary::-webkit-details-marker { display: none; }
+        .archive-summary:hover { background: var(--lavender-bg); }
 
         .toggle-icon {
-            font-size: 22px;
+            font-size: 24px;
             font-weight: 300;
             transition: transform 0.3s ease;
-            color: var(--black);
+            color: var(--purple);
         }
 
-        .archive-details[open] .toggle-icon {
-            transform: rotate(45deg);
-        }
+        .archive-details[open] .toggle-icon { transform: rotate(45deg); }
 
         .archive-content {
-            padding: 8px 32px 40px;
+            padding: 6px 30px 38px;
             border-top: 1px solid var(--line);
         }
 
         .history-item {
-            margin-top: 44px;
-            padding-bottom: 44px;
+            margin-top: 40px;
+            padding-bottom: 40px;
             border-bottom: 1px solid var(--line);
         }
 
-        .history-item:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
+        .history-item:last-child { border-bottom: none; padding-bottom: 0; }
 
         .history-title {
             color: var(--black);
             font-size: 19px;
             margin-bottom: 6px;
-            font-weight: 700;
+            font-weight: 800;
         }
 
         .history-date {
-            color: var(--gray);
+            color: var(--purple);
             font-size: 13px;
-            font-weight: 600;
-            margin-bottom: 16px;
-            letter-spacing: 0.02em;
+            font-weight: 700;
+            margin-bottom: 14px;
         }
 
-        ul.history-list {
-            padding-left: 18px;
-            color: var(--dark);
-            margin-bottom: 18px;
+        .award-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+            margin-top: 18px;
         }
 
-        ul.history-list li {
-            margin-bottom: 9px;
-            list-style-type: none;
-            position: relative;
-            font-size: 14.5px;
-        }
-
-        ul.history-list li::before {
-            content: '—';
-            position: absolute;
-            left: -18px;
-            color: var(--light-gray);
+        .award-box {
+            background: var(--lavender-bg);
+            padding: 26px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
         }
 
         #lightbox {
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(255, 255, 255, 0.97);
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(245, 240, 251, 0.97);
             backdrop-filter: blur(8px);
             z-index: 1000;
             display: none;
@@ -606,99 +497,81 @@
             transition: opacity 0.3s ease;
         }
 
-        #lightbox.show {
-            display: flex;
-            opacity: 1;
-        }
+        #lightbox.show { display: flex; opacity: 1; }
 
         #lightbox img {
             max-width: 90%;
             max-height: 80vh;
             border: 1px solid var(--border);
-            border-radius: 2px;
+            border-radius: 10px;
+            box-shadow: 0 20px 50px rgba(91, 45, 145, 0.15);
         }
 
         #lightbox-caption {
             color: var(--black);
-            margin-top: 22px;
+            margin-top: 20px;
             font-size: 15px;
-            letter-spacing: 0.01em;
             font-weight: 500;
         }
 
         #close-btn {
             position: absolute;
-            top: 30px;
-            right: 40px;
-            color: var(--black);
-            font-size: 36px;
+            top: 28px; right: 38px;
+            color: var(--purple);
+            font-size: 38px;
             cursor: pointer;
             transition: 0.2s;
             line-height: 1;
-            font-weight: 300;
         }
 
-        #close-btn:hover {
-            opacity: 0.5;
-        }
+        #close-btn:hover { opacity: 0.6; }
 
         footer {
-            padding: 110px 0 70px;
+            padding: 100px 0 60px;
             text-align: center;
-            background: var(--white);
+            background: var(--lavender-bg);
         }
 
         .footer-cta h3 {
             font-size: 30px;
             margin-bottom: 14px;
-            font-weight: 800;
-            letter-spacing: -0.02em;
+            font-weight: 900;
         }
 
-        .footer-cta p {
-            color: var(--gray);
-            margin-bottom: 36px;
-        }
+        .footer-cta p { color: var(--gray); margin-bottom: 34px; }
 
         .footer-contact {
             display: flex;
             justify-content: center;
             gap: 16px;
-            margin-bottom: 50px;
+            margin-bottom: 48px;
             flex-wrap: wrap;
         }
 
-        .footer-copy {
-            font-size: 12px;
-            color: var(--light-gray);
-            letter-spacing: 0.05em;
-        }
+        .footer-copy { font-size: 12px; color: var(--light-gray); letter-spacing: 0.04em; }
 
         @media (max-width: 768px) {
-            h1 { font-size: 34px; }
-            section { padding: 80px 0; }
-            #hero { padding: 100px 0 80px; }
-            .hero-layout { flex-direction: column-reverse; text-align: left; gap: 44px; align-items: flex-start; }
-            .hero-image { width: 100%; height: 320px; }
-            .work-row, .work-row:nth-child(even) { flex-direction: column; gap: 28px; }
+            h1 { font-size: 33px; }
+            section { padding: 76px 0; }
+            #hero { padding: 96px 0 76px; }
+            .work-row, .work-row:nth-child(even) { flex-direction: column; gap: 26px; }
             nav { display: none; }
-            .container { padding: 0 24px; }
+            .container { padding: 0 22px; }
         }
 
         @media print {
             * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-            @page { size: A4 portrait; margin: 14mm 12mm; }
-            body { background: #fff !important; color: #111 !important; }
+            @page { size: A4 portrait; margin: 14mm 11mm; }
+            body { background: #fff !important; }
             #progress-container, nav, .toggle-icon, #lightbox { display: none !important; }
             header { position: static !important; border: none !important; }
-            section { padding: 28px 0 !important; page-break-inside: auto; }
-            .work-row, .feature-box, .history-item, .gallery-item { page-break-inside: avoid !important; }
+            section { padding: 26px 0 !important; }
+            .work-row, .award-box, .history-item, .gallery-item { page-break-inside: avoid !important; }
             .slider-container { flex-wrap: wrap !important; overflow: visible !important; }
             .slider-item { flex: 1 1 45% !important; height: auto !important; }
             .slider-item img { height: 190px !important; }
             .archive-details { border: none !important; }
             .archive-content { display: block !important; }
-            .archive-summary { border-bottom: 1px solid #111 !important; }
         }
     </style>
 </head>
@@ -711,12 +584,12 @@
 
     <header>
         <div class="container nav-inner">
-            <div class="logo">KIM HYUNJIN</div>
+            <div class="logo">KIM <span>HYUNJIN</span></div>
             <nav>
                 <ul>
+                    <li><a href="#snap">Beauty CRM</a></li>
                     <li><a href="#lotte">Lotte</a></li>
-                    <li><a href="#snap">Snap</a></li>
-                    <li><a href="#project">Project</a></li>
+                    <li><a href="#auto">Automation</a></li>
                     <li><a href="#archive">Archive</a></li>
                 </ul>
             </nav>
@@ -724,118 +597,61 @@
     </header>
 
     <section id="hero">
-        <div class="container hero-layout">
-            <div class="hero-text">
-                <span class="intro-label">Commerce · CRM · Growth</span>
-                <h1>데이터로 거래를 설계하는<br>커머스 마케터입니다.</h1>
-                <p style="font-size: 16.5px; color: var(--dark);">
-                    고객 행동을 분석해 가설을 세우고, 프로모션과 CRM을 묶어 매출로 연결합니다. 온라인 CRM 운영부터 오프라인 판촉 실집행까지, 거래를 만드는 마케팅을 해왔습니다.
-                </p>
+        <div class="container hero-text">
+            <span class="intro-label">Beauty · Promotion · Data</span>
+            <h1>뷰티 데이터로 프로모션을 설계하고<br><span class="accent">현장에서 실행하는</span> 마케터입니다.</h1>
+            <p style="font-size: 17px;">
+                기초·색조·헤어·디바이스까지 다양한 뷰티 브랜드의 CRM을 운영하며 화장품 고객을 데이터로 읽어왔습니다. 프로모션 기획과 자동화를 묶어 매출로 연결하고, 현장에서 빠르게 실행하는 마케터 김현진입니다.
+            </p>
 
-                <div class="resume-tags">
-                    <span class="resume-tag">ADsP 데이터분석준전문가</span>
-                    <span class="resume-tag">사회조사분석사 2급</span>
-                    <span class="resume-tag">Google Analytics</span>
-                    <span class="resume-tag">OPIc IH</span>
-                </div>
-
-                <div style="margin-top: 40px;">
-                    <a href="#lotte" class="btn">View Work</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <img src="profile.jpg" alt="김현진">
-            </div>
-        </div>
-    </section>
-
-    <section id="lotte">
-        <div class="container">
-            <h2><span class="section-num">01</span> 롯데마트 · 슈퍼 판촉마케팅</h2>
-            <div class="meta">
-                <span>2026 상반기</span>
-                <span class="dot"></span>
-                <span class="tag">2026 I'M Selection</span>
-                <span class="dot"></span>
-                <span>전단 기획 · 리텐션 전략 · 프로모션 데이터 분석</span>
+            <div class="resume-tags">
+                <span class="resume-tag">사회조사분석사 2급</span>
+                <span class="resume-tag">ADsP 데이터분석</span>
+                <span class="resume-tag">Google Analytics</span>
+                <span class="resume-tag">OPIc IH</span>
             </div>
 
-            <div class="tech-stack">
-                <span class="tech-tag">Offline Retail</span>
-                <span class="tech-tag">Promotion</span>
-                <span class="tech-tag">Retention</span>
-                <span class="tech-tag">Behavioral Economics</span>
-            </div>
-
-            <div class="work-row">
-                <div class="work-content">
-                    <span class="num">PROJECT 01</span>
-                    <h3>공급자 관점을 고객 관점으로, 전단 재설계</h3>
-                    <p>
-                        경쟁 3사가 모두 상품을 종류별로 나열하는 공급자 관점에 의문을 던졌습니다. 카테고리가 아니라 <strong>고객의 하루(식생활 동선)</strong>를 축으로 전단을 재구성하고, 레이아웃·핵심 상품·카피를 직접 기획해 <strong>실제 매장에 배포</strong>했습니다.
-                    </p>
-                    <p>
-                        효과 검증에서는 오픈 효과가 섞여 인과를 단정하지 않고, '고객이 전단을 참고했는가'를 봤습니다. 전단 1순위 삼겹살은 통큰데이 대비 <span class="highlight">7.4배</span> 팔린 반면 전단에 없는 아이스크림은 오히려 감소했습니다. 전 품목이 고르게 오르는 오픈 효과와 달리, 전단 품목만 차등 반응한 것입니다.
-                    </p>
-                </div>
-                <div class="work-image" onclick="openModal(this)">
-                    <img src="lotte1.png" alt="문흥점 리뉴얼 전단">
-                </div>
-            </div>
-
-            <div class="work-row">
-                <div class="work-content">
-                    <span class="num">PROJECT 02</span>
-                    <h3>방문 빈도 기반 리텐션 장치 기획</h3>
-                    <p>
-                        '객단가를 어떻게 올릴까'라는 과제에서, 등급별 데이터 분석으로 <strong>객단가는 한 번에 많이가 아니라 방문 빈도가 만든다</strong>는 점을 도출했습니다. (Heavy 고객 월 누적이 신규의 <span class="highlight">3.4배</span>, 차이는 객단가가 아닌 방문 횟수)
-                    </p>
-                    <p>
-                        행사 이후 빠져나가는 고객을 붙잡기 위해, 혜택을 먼저 주고 방문하지 않으면 소멸하는 <strong>손실회피 기반 리텐션 장치</strong>를 설계했습니다. 채워서 받는 기존 적립과 반대로 '받은 것을 지키게' 만들어 재방문을 유도하는 구조입니다.
-                    </p>
-                </div>
-                <div class="work-image" onclick="openModal(this)">
-                    <img src="lotte2.png" alt="리텐션 장치 작동 구조">
-                </div>
+            <div style="margin-top: 38px;">
+                <a href="#snap" class="btn">View Work</a>
             </div>
         </div>
     </section>
 
     <section id="snap">
         <div class="container">
-            <h2><span class="section-num">02</span> 스냅컴퍼니 CRM 마케팅</h2>
+            <h2><span class="section-num">01</span> 스냅컴퍼니 — 뷰티 CRM 마케팅</h2>
             <div class="meta">
                 <span>2024.04 — 2025.05</span>
                 <span class="dot"></span>
-                <span>CRM 캠페인 타겟팅 · 프로모션 수익성 설계</span>
+                <span>뷰티 브랜드 CRM 타겟팅 · 프로모션 수익성 설계</span>
             </div>
 
             <div class="tech-stack">
-                <span class="tech-tag">CRM Pipeline</span>
+                <span class="tech-tag">Beauty E-commerce</span>
+                <span class="tech-tag">CRM</span>
                 <span class="tech-tag">A/B Testing</span>
-                <span class="tech-tag">Cohort Analysis</span>
                 <span class="tech-tag">Reward Design</span>
             </div>
 
             <div class="work-row">
                 <div class="work-content">
                     <span class="num">01</span>
-                    <h3>행동 데이터 기반 CRM 캠페인 타겟팅</h3>
+                    <h3>다양한 뷰티 카테고리의 CRM 운영</h3>
                     <p>
-                        20여 개 B2B 클라이언트의 CRM 캠페인을 전담하며, 일괄 발송 관행을 정교한 타겟 마케팅으로 전환했습니다. 장바구니 유기·미구매 등 행동 로그를 분석해 세그먼트별 시나리오를 설계하고, 알림톡·친구톡 등 채널로 개인화 캠페인을 운영했습니다.
+                        20여 개 이커머스 클라이언트의 CRM을 전담했고, 그중 다수가 뷰티 브랜드였습니다. <strong>기초·색조·헤어케어부터 뷰티 디바이스까지</strong> 폭넓은 카테고리를 다뤘고, 특히 고가 기초 라인의 구독형 모델과 헤어케어 멤버십을 운영하며 화장품 고객의 <strong>구매·재구매 패턴</strong>을 데이터로 이해했습니다.
                     </p>
                 </div>
                 <div class="work-image" onclick="openModal(this)">
-                    <img src="snap-crm-pipeline.png" alt="CRM 자동화 시나리오 설계">
+                    <img src="snap-crm-pipeline.png" alt="뷰티 CRM 자동화 시나리오 설계">
                 </div>
             </div>
 
             <div class="work-row">
                 <div class="work-content">
                     <span class="num">02</span>
-                    <h3>A/B 테스트 기반 성과 최적화</h3>
+                    <h3>A/B 테스트로 구독형 뷰티 전환율 개선</h3>
                     <p>
-                        타겟과 소재를 통제한 A/B 테스트를 반복 실행해 핵심 캠페인 구매 전환율(CVR) <span class="highlight">3.1%p 상승</span>, 광고 수익률(ROAS) <span class="highlight">965%p 개선</span>을 견인했습니다. 성과는 정례 리포팅으로 관리했습니다.
+                        구독형 뷰티 캠페인에서 고객 행동 로그를 분석해 세그먼트별 타겟팅을 설계하고, 타겟·소재를 통제한 A/B 테스트를 반복했습니다. 그 결과 구매 전환율(CVR) <span class="highlight">3.1%p</span>, 광고 수익률(ROAS) <span class="highlight">965%p</span> 개선을 견인했습니다.
                     </p>
                 </div>
                 <div class="work-image" onclick="openModal(this)">
@@ -846,9 +662,9 @@
             <div class="work-row">
                 <div class="work-content">
                     <span class="num">03</span>
-                    <h3>프로모션 수익성 설계</h3>
+                    <h3>경쟁사 분석 기반 리워드·프로모션 설계</h3>
                     <p>
-                        단순 할인 경쟁을 지양하고자 경쟁사 리워드·멤버십 스킴을 전수 조사하고, 주력 상품 객단가와 연동한 <strong>'객단가 대비 리워드 지수'</strong>를 자체 기획했습니다. 수익성을 지키며 고객을 락인하는 쿠폰 스킴을 숫자로 제안해 도입했습니다.
+                        멤버십 리뉴얼 시 경쟁사 리워드 스킴을 전수 조사하고, 주력 상품 객단가와 연동한 <strong>'객단가 대비 리워드 지수'</strong>를 자체 기획했습니다. 단순 할인 경쟁 대신 수익성을 지키는 프로모션을 숫자로 설계해 도입했습니다.
                     </p>
                 </div>
                 <div class="work-image" onclick="openModal(this)">
@@ -858,54 +674,87 @@
         </div>
     </section>
 
-    <section id="project">
+    <section id="lotte">
         <div class="container">
-            <h2><span class="section-num">03</span> Data & Automation Projects</h2>
+            <h2><span class="section-num">02</span> 롯데마트 · 슈퍼 판촉마케팅</h2>
+            <div class="meta">
+                <span>2026 상반기</span>
+                <span class="dot"></span>
+                <span class="tag">2026 I'M Selection</span>
+                <span class="dot"></span>
+                <span>전단 기획 · 리텐션 전략 · 현장 실행</span>
+            </div>
+
+            <div class="tech-stack">
+                <span class="tech-tag">Offline Retail</span>
+                <span class="tech-tag">Promotion</span>
+                <span class="tech-tag">On-site Execution</span>
+                <span class="tech-tag">Data Analysis</span>
+            </div>
+
+            <div class="work-row">
+                <div class="work-content">
+                    <span class="num">01</span>
+                    <h3>고객 관점으로 전단 재설계 + 현장 실집행</h3>
+                    <p>
+                        상품을 종류별로 나열하던 방식에서 벗어나 <strong>고객의 하루(동선)</strong>를 축으로 전단을 재구성하고, 핵심 상품 구성·레이아웃·카피를 직접 기획해 <strong>실제 매장에 배포</strong>했습니다. 책상 위 기획이 아니라 현장에 적용한 경험입니다.
+                    </p>
+                    <p>
+                        효과 검증에서는 오픈 효과를 감안해 '고객이 전단을 참고했는가'를 봤고, 전단 상품은 행사 대비 <span class="highlight">7.4배</span> 판매된 반면 전단에 없는 품목은 오히려 감소했습니다.
+                    </p>
+                </div>
+                <div class="work-image" onclick="openModal(this)">
+                    <img src="lotte1.png" alt="문흥점 리뉴얼 전단">
+                </div>
+            </div>
+
+            <div class="work-row">
+                <div class="work-content">
+                    <span class="num">02</span>
+                    <h3>방문 빈도 기반 리텐션 장치 기획</h3>
+                    <p>
+                        등급별 구매 데이터로 <strong>객단가는 방문 빈도가 만든다</strong>는 점을 도출하고(상위 고객 월 누적이 신규의 <span class="highlight">3.4배</span>), 혜택을 먼저 주고 방문하지 않으면 소멸하는 손실회피 기반 리텐션 장치를 설계했습니다. 받은 것을 지키게 만들어 재방문을 유도하는 구조입니다.
+                    </p>
+                </div>
+                <div class="work-image" onclick="openModal(this)">
+                    <img src="lotte2.png" alt="리텐션 장치 작동 구조">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="auto">
+        <div class="container">
+            <h2><span class="section-num">03</span> 자동화 · 데이터 프로젝트</h2>
             <div class="meta">
                 <span>2025.09 — 2026.03</span>
                 <span class="dot"></span>
                 <span class="tag">CJ AX WAVE 1기</span>
                 <span class="dot"></span>
-                <span>AI 서비스 기획자 양성 과정</span>
+                <span>마케팅 자동화 · 데이터 분석</span>
             </div>
 
-            <p style="margin-bottom: 36px; color: var(--gray); font-size: 14.5px;">
-                CJ AX WAVE 과정에서 수행한 데이터·자동화 프로젝트입니다. 마케터의 리소스를 줄이고 의사결정을 데이터로 뒷받침하는 역량을 길렀습니다.
+            <div class="tech-stack">
+                <span class="tech-tag">n8n Automation</span>
+                <span class="tech-tag">LLM Content</span>
+                <span class="tech-tag">Power BI</span>
+                <span class="tech-tag">SQL</span>
+            </div>
+
+            <p style="margin-bottom: 30px;">
+                CJ AX WAVE 과정에서 수행한 자동화·데이터 프로젝트입니다. 매일 바뀌는 재고와 외국인 고객이 많은 뷰티 리테일 환경에서, 반복 콘텐츠 제작을 줄이고 다국어로 빠르게 확산하는 데 응용할 수 있는 역량입니다.
             </p>
 
-            <div class="feature-grid">
-                <div class="feature-box">
-                    <span class="feature-num">P.01</span>
-                    <h4>Traxk — CVR 최적화 솔루션</h4>
-                    <p>구매 여정의 이탈 패턴을 분석하고 타겟 맞춤 콘텐츠를 노출해 결제 전환율을 끌어올리는 솔루션을 기획했습니다.</p>
-                </div>
-                <div class="feature-box">
-                    <span class="feature-num">P.02</span>
-                    <h4>Trend Agent — 콘텐츠 자동화</h4>
-                    <p>n8n과 LLM API를 연동해 대본·렌더링·업로드까지 무인 작동하는 콘텐츠 파이프라인을 구축, 제작 공수를 50% 이상 절감했습니다.</p>
-                </div>
-                <div class="feature-box">
-                    <span class="feature-num">P.03</span>
-                    <h4>Coturé — CRM 자동화 툴</h4>
-                    <p>RFM 분석으로 세그먼트를 자동 분류하고, 생성형 AI로 타겟 맞춤 캠페인 에셋을 원클릭 생성하는 툴을 구현했습니다.</p>
-                </div>
-                <div class="feature-box">
-                    <span class="feature-num">P.04</span>
-                    <h4>Lumiere BI — 전략 대시보드</h4>
-                    <p>Power BI와 SQL로 핵심 고객층의 리텐션·구매 주기 이탈을 시각화하고, 비효율 예산을 진단했습니다.</p>
-                </div>
-            </div>
-
             <div class="gallery-grid">
-                <div class="gallery-item" onclick="openModal(this)"><img src="traxk-slide-2.jpg" alt="Traxk CVR 로직"><div class="gallery-caption">Traxk · 전환율 최적화 로직</div></div>
-                <div class="gallery-item" onclick="openModal(this)"><img src="trend-workflow-generate.png" alt="Trend Agent 자동화"><div class="gallery-caption">Trend Agent · 자산 자동 생성</div></div>
-                <div class="gallery-item" onclick="openModal(this)"><img src="coture-crm-segment.jpg" alt="Coturé RFM"><div class="gallery-caption">Coturé · RFM 세그먼트 분석</div></div>
-                <div class="gallery-item" onclick="openModal(this)"><img src="coture-bi-cohort.jpg" alt="Lumiere BI 코호트"><div class="gallery-caption">Lumiere BI · 코호트 리텐션 분석</div></div>
+                <div class="gallery-item" onclick="openModal(this)"><img src="trend-workflow-generate.png" alt="콘텐츠 자동 생성"><div class="gallery-caption">콘텐츠 자동화 — 제작 공수 50%↓</div></div>
+                <div class="gallery-item" onclick="openModal(this)"><img src="trend-workflow-plan.png" alt="자동화 아키텍처"><div class="gallery-caption">n8n + LLM 파이프라인 설계</div></div>
+                <div class="gallery-item" onclick="openModal(this)"><img src="coture-bi-cohort.jpg" alt="BI 코호트 분석"><div class="gallery-caption">Power BI — 리텐션·이탈 분석</div></div>
+                <div class="gallery-item" onclick="openModal(this)"><img src="coture-bi-dashboard.jpg" alt="BI 대시보드"><div class="gallery-caption">데이터 시각화 대시보드</div></div>
             </div>
         </div>
     </section>
 
-    <section id="archive" style="padding-top: 80px;">
+    <section id="archive" style="padding-top: 76px;">
         <div class="container">
             <details class="archive-details">
                 <summary class="archive-summary">
@@ -914,13 +763,33 @@
                 </summary>
 
                 <div class="archive-content">
-                    <div class="history-item">
+                    <div class="award-grid">
+                        <div class="award-box">
+                            <h4 style="color: var(--purple); margin-bottom: 14px; font-size: 17px;">주요 활동</h4>
+                            <ul style="color: var(--ink); font-size: 14px; line-height: 1.8;">
+                                <li><strong>페이스북 유니버시티 아너스클럽 1기</strong> (2022.3–7)<br><span style="color: var(--gray);">퍼포먼스 마케팅 캠페인 최적화</span></li>
+                                <li style="margin-top:8px;"><strong>KB국민은행 디지털 서포터즈</strong> (2021.12–2022.3)<br><span style="color: var(--gray);">오프라인 고객 대면 및 온보딩</span></li>
+                                <li style="margin-top:8px;"><strong>인천 영 MICE 리더 6기</strong> (2021.6–12)<br><span style="color: var(--gray);">현장 운영 및 콘텐츠 기획</span></li>
+                            </ul>
+                        </div>
+                        <div class="award-box">
+                            <h4 style="color: var(--purple-deep); margin-bottom: 14px; font-size: 17px;">수상</h4>
+                            <ul style="color: var(--ink); font-size: 14px; line-height: 1.8;">
+                                <li><strong>최우수상</strong> · 페이스북 유니버시티 아너스클럽 1기 (2022.07)</li>
+                                <li style="margin-top:8px;"><strong>최우수학생상</strong> · 페이스북 유니버시티 1기 (2022.03)</li>
+                                <li style="margin-top:8px;"><strong>팀 우수상</strong> · 인천 영 마이스 리더 6기 (2021.12)</li>
+                                <li style="margin-top:8px;"><strong>금상</strong> · 제3회 한국 스마트 관광콘텐츠 콘테스트 (2021.11)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="history-item" style="margin-top:44px;">
                         <h3 class="history-title">페이스북 유니버시티 1기 & 아너스클럽</h3>
-                        <div class="history-date">2022.01 — 2022.07 · 1기 최우수학생상, 아너스클럽 최우수상</div>
+                        <div class="history-date">2022.1 — 2022.7 · 최우수학생상, 아너스클럽 최우수상</div>
                         <p style="font-size: 14.5px;">인지 단계 소비자를 전환시키는 타겟별 커뮤니케이션 전략을 수립하고, 정량 수치로 가설을 검증해 최우수 성과를 달성했습니다.</p>
                         <div class="slider-wrapper">
                             <div class="slider-container">
-                                <div class="slider-item" onclick="openModal(this)"><img src="fbuh1.png" alt="아너스클럽 전략"></div>
+                                <div class="slider-item" onclick="openModal(this)"><img src="fbuh1.png" alt="전략"></div>
                                 <div class="slider-item" onclick="openModal(this)"><img src="fbuh2.png" alt="성과"></div>
                                 <div class="slider-item" onclick="openModal(this)"><img src="fbu1.png" alt="수료"></div>
                             </div>
@@ -929,31 +798,20 @@
 
                     <div class="history-item">
                         <h3 class="history-title">KB국민은행 대학생 디지털 서포터즈</h3>
-                        <div class="history-date">2021.12 — 2022.03 · 오프라인 고객 대면 · VOC</div>
-                        <p style="font-size: 14.5px;">장년층 고객도 쉽게 따라 할 수 있는 모바일 앱 온보딩 가이드를 직접 기획·배포하고, 대면 소통으로 서비스 여정의 마찰 구간을 청취해 안내 방식을 개선했습니다.</p>
-                        <div class="gallery-grid">
-                            <div class="gallery-item" onclick="openModal(this)"><img src="kb-1.jpg" alt="KB 활동"></div>
-                            <div class="gallery-item" onclick="openModal(this)"><img src="kb-2.jpg" alt="KB 활동"></div>
-                        </div>
-                    </div>
-
-                    <div class="history-item">
-                        <h3 class="history-title">인천 영 MICE 리더 6기</h3>
-                        <div class="history-date">2021.06 — 2021.12 · 팀 우수상</div>
-                        <p style="font-size: 14.5px;">자체 설문으로 MICE 인지도를 정량 파악하고 핵심 타깃을 설정해, 예능 포맷 인터뷰 콘텐츠를 기획하고 출연까지 주도했습니다.</p>
+                        <div class="history-date">2021.12 — 2022.3 · 오프라인 고객 대면 · 현장 응대</div>
+                        <p style="font-size: 14.5px;">다양한 연령층 고객을 직접 응대하며 모바일 앱 온보딩을 도왔고, 현장에서 고객 반응과 페인포인트를 읽는 감각을 길렀습니다.</p>
                         <div class="slider-wrapper">
                             <div class="slider-container">
-                                <div class="slider-item" onclick="openModal(this)"><img src="icn2.png" alt="타깃 분석"></div>
-                                <div class="slider-item" onclick="openModal(this)"><img src="icn3.png" alt="시놉시스"></div>
-                                <div class="slider-item" onclick="openModal(this)"><img src="icn1.png" alt="기획"></div>
+                                <div class="slider-item" onclick="openModal(this)"><img src="kb-1.jpg" alt="KB 활동"></div>
+                                <div class="slider-item" onclick="openModal(this)"><img src="kb-2.jpg" alt="KB 활동"></div>
                             </div>
                         </div>
                     </div>
 
                     <div class="history-item">
                         <h3 class="history-title">제3회 한국 스마트 관광 콘텐츠 콘테스트</h3>
-                        <div class="history-date">2021.11 · 금상</div>
-                        <p style="font-size: 14.5px;">ICT 기술과 관광 데이터를 융합한 플랫폼 서비스를 제안했습니다. 시장 데이터로 페인포인트를 도출하고 비즈니스 모델을 기획했습니다.</p>
+                        <div class="history-date">2021.11 · 금상 · 데이터 기반 서비스 기획</div>
+                        <p style="font-size: 14.5px;">ICT 기술과 데이터를 융합한 플랫폼 서비스를 제안했습니다. 시장 데이터로 페인포인트를 도출하고 비즈니스 모델을 기획했습니다.</p>
                         <div class="slider-wrapper">
                             <div class="slider-container">
                                 <div class="slider-item" onclick="openModal(this)"><img src="stcc6.png" alt="발표"></div>
@@ -971,7 +829,7 @@
         <div class="container">
             <div class="footer-cta">
                 <h3>Let's Connect</h3>
-                <p>데이터로 읽은 인사이트를 거래와 성과로 연결하겠습니다.</p>
+                <p>뷰티 데이터와 프로모션 역량을 오프뷰티의 매출과 성장으로 잇겠습니다.</p>
                 <div class="footer-contact">
                     <a href="mailto:boysangme@gmail.com" class="btn btn-outline">boysangme@gmail.com</a>
                 </div>
